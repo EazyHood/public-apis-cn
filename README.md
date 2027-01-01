@@ -477,6 +477,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi) | NHL历史数据和统计 | No | Yes | Unknown |
 | [Oddsmagnet](https://data.oddsmagnet.com) | 来自多家英国博彩公司的赔率历史 | No | Yes | Yes |
 | [OpenLigaDB](https://www.openligadb.de) | 众包体育联赛结果 | No | Yes | Yes |
+| [OpuAs](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_public_apis_cn_eazyhood) | 🆓+💰 足球实时胜率曲线、逐射 xG 与传球网络 API，免费 1000 次/天不用绑卡，付费 $29/月起，无赔率数据 | `apiKey` | Yes | Yes |
 | [ParlayAPI](https://parlay-api.com/docs#quickstart) | 🆓+💰 NBA 等赛事赔率聚合，公开示例免密钥（每小时 60 次、最多 5 场），付费可选全部赛事与更多博彩公司 | No | Yes | Yes |
 | [PinnFeed](https://pinnfeed.io/docs) | 🆓+💰 通过 REST 和 WebSocket 提供实时 Pinnacle 赔率，含去水（no-vig）公平赔率和收盘赔率历史 | `apiKey` | Yes | Yes |
 | [Premier League Standings ](https://rapidapi.com/heisenbug/api/premier-league-live-scores/) | 当前所有英超积分榜和统计 | `apiKey` | Yes | Unknown |
